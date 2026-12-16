@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A side above three requires area strictly above nine, even with rotations.",
+      "clause": "lower",
+      "conclusion": "Every feasible tile count must meet the stated lower endpoint.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. Every feasible tile count must meet the stated lower endpoint.",
+      "dependencies": "Soifer page 383 lists ten through fourteen. The later comment improves only the upper endpoint.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Area strictly above nine requires at least ten tiles. Paterson's thirteen tile construction covers a square of area eleven halves plus three times the square root of two, strictly above nine. Repeating one pose yields fourteen tiles since distinct poses are not required.",
+      "quantifiers": "Every cover at order three needs the stated lower count and there must exist a fourteen tile cover.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. Every feasible tile count must meet the stated lower endpoint.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A side above three requires area strictly above nine, even with rotations.",
+      "clause": "upper",
+      "conclusion": "The existence assertion supplies a cover at the claimed upper count.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The existence assertion supplies a cover at the claimed upper count.",
+      "dependencies": "Soifer page 383 lists ten through fourteen. The later comment improves only the upper endpoint.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Area strictly above nine requires at least ten tiles. Paterson's thirteen tile construction covers a square of area eleven halves plus three times the square root of two, strictly above nine. Repeating one pose yields fourteen tiles since distinct poses are not required.",
+      "quantifiers": "Every cover at order three needs the stated lower count and there must exist a fourteen tile cover.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The existence assertion supplies a cover at the claimed upper count.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A side above three requires area strictly above nine, even with rotations.",
+      "clause": "side",
+      "conclusion": "The selected real side length strictly exceeds the integer order.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. The selected real side length strictly exceeds the integer order.",
+      "dependencies": "Soifer page 383 lists ten through fourteen. The later comment improves only the upper endpoint.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Area strictly above nine requires at least ten tiles. Paterson's thirteen tile construction covers a square of area eleven halves plus three times the square root of two, strictly above nine. Repeating one pose yields fourteen tiles since distinct poses are not required.",
+      "quantifiers": "Every cover at order three needs the stated lower count and there must exist a fourteen tile cover.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. The selected real side length strictly exceeds the integer order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A side above three requires area strictly above nine, even with rotations.",
+      "clause": "tiles",
+      "conclusion": "Each pair of direction coordinates has squared norm one.",
+      "definitions": "The two rotated coordinate projections have absolute value at most one half. Each pair of direction coordinates has squared norm one.",
+      "dependencies": "Soifer page 383 lists ten through fourteen. The later comment improves only the upper endpoint.",
+      "hypotheses": "Tiles can project outside the target and overlap. The unit direction fixes both perpendicular axes.",
+      "nonvacuity": "Area strictly above nine requires at least ten tiles. Paterson's thirteen tile construction covers a square of area eleven halves plus three times the square root of two, strictly above nine. Repeating one pose yields fourteen tiles since distinct poses are not required.",
+      "quantifiers": "Every cover at order three needs the stated lower count and there must exist a fourteen tile cover.",
+      "scope_and_credit": "The discussion attributes this covering statement to Soifer. Each pair of direction coordinates has squared norm one.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9c2d3b11e006a71a576b72520dac969751db3034734adf90c81255e9c2e1e6b6",
+  "repository": "lean4human/L4H-20261216-232551-51B6-SoiferSquareCoverOrderThird",
+  "reviewer_operation": "site-review--OFWnLJgkntBY7_FIHk32Iut61poCCALnz7D7ot2ngs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every cover at order three needs the stated lower count and there must exist a fourteen tile cover. Soifer page 383 lists ten through fourteen. The later comment improves only the upper endpoint. A side above three requires area strictly above nine, even with rotations.",
+  "source_digest": "9ab24594171f129c4328244b882d15d3d8945e85eb323e1370b06c6d466c8dd0",
+  "target_id": "proposition"
+}

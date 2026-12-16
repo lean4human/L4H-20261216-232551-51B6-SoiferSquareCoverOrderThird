@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "5b620efc98bb7780d71867ac9831a6574e52ed39d42c283d15ca0458bfcef8c7",
-      "source": {
-        "revision": "8d2ed71ee568c891bd9ad4fa06958e59a0b2390c",
-        "path": "README.md",
-        "sha256": "9ab24594171f129c4328244b882d15d3d8945e85eb323e1370b06c6d466c8dd0",
-        "authors": [
-          "Alexander Soifer"
-        ],
-        "locator": "Open Problem Garden, node 37327, Discussion, third order",
-        "prior_credit": "Alexander Soifer lists this interval on page 383 without a proof there."
-      },
       "reading": {
         "en": {
           "statement": "Let $\\Pi(n)$ be the minimum number of unit squares covering a square of some side $L>n$. Then $10 \\leq \\Pi (3) \\leq 14$.",
@@ -35,7 +23,43 @@
           "title": "Soifer 的三阶正方形覆盖界",
           "value": "在第 3 阶，少于 10 块无法覆盖，14 块可以覆盖。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Side length strictly exceeds the integer. All four sides of each square are included.",
+        "correspondence": {
+          "conclusion": "All feasible counts are at least 10, and the count 14 is attainable.",
+          "correspondence": "A cover extends to a larger count by repeating tiles. This makes feasibility at the upper endpoint equivalent to the upper bound on the minimum.",
+          "definitions": "Translate and rotate the target to the box from zero to L in each coordinate. The two projection directions are orthogonal unit vectors. Each absolute projection from the center must be at most one half.",
+          "hypotheses": "Use closed unit squares with independent rotations and translations. Overlaps and protrusions are allowed. The entire closed target must be covered.",
+          "reviewer": "site-review--OFWnLJgkntBY7_FIHk32Iut61poCCALnz7D7ot2ngs",
+          "scope": "The stated result for order 3 alone.",
+          "source_statement": "Let $\\Pi(n)$ be the minimum number of unit squares covering a square of some side $L>n$. Then $10 \\leq \\Pi (3) \\leq 14$."
+        },
+        "dependencies": "Real arithmetic, natural order, absolute value and finite indices.",
+        "domains": "Finite indexed families of closed squares in the real Euclidean plane.",
+        "evidence": {
+          "audit_sha256": "2684c573db175ce68c6a3304cbae6a8221ba00ae16f71b907270d3418bf66d9b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9c2d3b11e006a71a576b72520dac969751db3034734adf90c81255e9c2e1e6b6"
+        },
+        "nonvacuity": "A grid with n plus one rows and n plus one columns covers a strictly larger square.",
+        "preparer": "site-publication-8d2ed71ee568c891bd9ad4fa06958e59a0b2390c",
+        "reviewer": "site-review--OFWnLJgkntBY7_FIHk32Iut61poCCALnz7D7ot2ngs",
+        "source_sha256": "9ab24594171f129c4328244b882d15d3d8945e85eb323e1370b06c6d466c8dd0",
+        "target_digest": "5b620efc98bb7780d71867ac9831a6574e52ed39d42c283d15ca0458bfcef8c7"
+      },
+      "source": {
+        "authors": [
+          "Alexander Soifer"
+        ],
+        "locator": "Open Problem Garden, node 37327, Discussion, third order",
+        "path": "README.md",
+        "prior_credit": "Alexander Soifer lists this interval on page 383 without a proof there.",
+        "revision": "8d2ed71ee568c891bd9ad4fa06958e59a0b2390c",
+        "sha256": "9ab24594171f129c4328244b882d15d3d8945e85eb323e1370b06c6d466c8dd0"
+      },
+      "state": "ready",
+      "target_digest": "5b620efc98bb7780d71867ac9831a6574e52ed39d42c283d15ca0458bfcef8c7"
     }
   }
 }
